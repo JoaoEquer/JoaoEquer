@@ -42,4 +42,4 @@ Also used: React, Vite, Tailwind, NestJS, MySQL, Firebase, Google Cloud, Swagger
 
 Systems Analysis and Development, Descomplica (2022 to 2024), with an academic excellence award in Mobile Development and AI Algorithms. Before software: army, smartphone repair, administrative work.
 
-[LinkedIn](https://www.linkedin.com/in/joão-victor-equer-5033b8209)
+[LinkedIn](https://www.linkedin.com/in/joaoequer)
