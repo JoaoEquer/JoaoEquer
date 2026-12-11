@@ -16,6 +16,12 @@ I build and ship products end to end: architecture, API, mobile app, deploy, mon
 
 **Weekly reporting agent** (private, in development). LangGraph.js, a custom MCP client, human approval before any write.
 
+## Open source contributions
+
+- **[Atlas](https://github.com/marqueskaio/atlas)**, a desktop app for coding agents. 7 PRs merged: plugin themes as data (SDK 24), the marketplace directory, messages that no longer vanish on reload. I also publish three themes in its marketplace: [Areia](https://github.com/JoaoEquer/atlas-areia), [Café](https://github.com/JoaoEquer/atlas-cafe) and [Grafite](https://github.com/JoaoEquer/atlas-grafite).
+- **[Tiê AI](https://github.com/AlexandreLPA/tieia)**, a local AI video editor. 10 PRs merged: split a 2,291-line client into one file per area, model fallback and CI for the AI backend.
+- **[Project Club](https://github.com/RiqueBitt/ProjectClub)**, a community platform. 7 PRs merged: 4x less JavaScript on the site and login, constant-time comparison of the CI secret, personal data removed from the public repo.
+
 ## What I use, and for what
 
 | Tool | Where it earns its place |
